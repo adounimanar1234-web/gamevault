@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0d1018">
+<title>GameVault — Your next adventure</title>
+<link rel="stylesheet" href="style.css">
+<script src="catalog.js" defer></script>
+<script src="script.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="topbar">
+  <div class="shell header-inner">
+    <a class="brand" href="#home" aria-label="GameVault home"><span class="brand-mark">GV</span><span>game<span class="lime">vault.</span></span></a>
+    <nav class="nav" id="navigation" aria-label="Main navigation">
+      <a href="#home" data-nav="home">Discover</a><a href="#store" data-nav="store">Store</a><a href="#library" data-nav="library">My library</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-button" id="searchButton" aria-label="Search games" title="Search games"><span class="ico" data-icon="search"></span></button>
+      <a class="icon-button" data-nav="wishlist" href="#wishlist" aria-label="Wishlist" title="Wishlist"><span class="ico" data-icon="heart"></span></a>
+      <a class="icon-button cart-button" data-nav="cart" href="#cart" aria-label="Shopping cart" title="Shopping cart"><span class="ico" data-icon="bag"></span><span id="cartCount" class="count">0</span></a>
+      <a class="btn btn-small primary" id="accountLink" href="#login">Sign in <span class="ico" data-icon="arrow-up"></span></a>
+      <button class="icon-button menu-button" id="menuButton" aria-label="Toggle navigation" aria-expanded="false"><span class="ico" data-icon="menu"></span></button>
+    </div>
+  </div>
+</header>
+<main class="shell" id="main" tabindex="-1"></main>
+<footer class="footer"><div class="shell footer-inner"><a class="brand" href="#home"><span class="brand-mark">GV</span><span>game<span class="lime">vault.</span></span></a><span>Independent academic demo · Illustrative TND prices · Game covers belong to their respective publishers · No real purchases</span><a href="#store">Browse games <span class="ico" data-icon="arrow-right"></span></a></div></footer>
+<div id="toast" role="status" aria-live="polite"></div>
+
+</body>
+</html>
